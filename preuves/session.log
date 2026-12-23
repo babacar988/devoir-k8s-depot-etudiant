@@ -1,0 +1,101 @@
+[?2004h]0;MINGW64:/c/DITI5/DevOps Avance/devoir/devoir-k8s-depot-etudiant
+[32mbabac@SARR-BABACAR [35mMINGW64 [33m/c/DITI5/DevOps Avance/devoir/devoir-k8s-depot-etudiant[36m (develop)[0m
+$ [7msource scripts/params.sh 411252293[27m[C[Csource scripts/params.sh 411252293
+[?2004l==== Paramètres personnels — matricule 411252293 ====
+Namespace .............. ex-411252293
+Réplicas de l'API ...... 4
+Limite mémoire API ..... 96Mi
+NodePort front ......... 30393
+NodePort Adminer ....... 31393
+Base PostgreSQL ........ isi_411252293
+Couleur du front ....... seagreen
+Nœud ................... docker-desktop
+Accès aux NodePorts .... http://127.0.0.1:<port>
+[?2004h[20:48:30 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ ^[[200~kubectl get nodes[?5h[?5l~[K[1P[1P[1P[1P[1P[2P[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l
+[?2004lNAME             STATUS   ROLES           AGE   VERSION
+docker-desktop   Ready    control-plane   21d   v1.36.1
+[?2004h[20:49:28 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ [K[20:49:28 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ [K[20:49:28 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ [7mkubectl get nodes -o[27m
+[7mwide[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get nodes -o
+wide
+[?2004lerror: flag needs an argument: 'o' in -o
+See 'kubectl get --help' for usage.
+bash: wide: command not found
+[?2004h[20:51:04 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ widekubectl get nodes -o WIDE[K[K[K[Kwide
+[?2004lNAME             STATUS   ROLES           AGE   VERSION   INTERNAL-IP    EXTERNAL-IP   OS-IMAGE         KERNEL-VERSION                              CONTAINER-RUNTIME
+docker-desktop   Ready    control-plane   21d   v1.36.1   192.168.65.3   <none>        Docker Desktop   6.6.114.1-microsoft-standard-WSL2 (amd64)   docker://29.10.1
+[?2004h[20:51:25 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:55:55 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:55:55 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:55:55 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:55:55 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:55:55 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:55:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ ^?[K[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l
+[?2004l[?2004h[20:56:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ [7mgit add scripts preuves k8s/00-namespace.yaml && git commit -m "ex0 : démarra[27m[7mg[27m[7me" && git push[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit add scripts preuves k8s/00-namespace.yaml && git commit -m "ex0 : démarrage" && git push
+[?2004lfatal: pathspec 'k8s/00-namespace.yaml' did not match any files
+[?2004h[20:57:03 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:58:37 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:58:37 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:58:38 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:58:38 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:58:38 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ git add scripts preuves k8s/00-namespace.yaml && git commit -m "ex0 : démarrage" && git push[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get nodes -o wide[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[Kall
+[?2004lNo resources found in ex-411252293 namespace.
+[?2004h[20:58:47 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ kubectl get allgit add scripts preuves k8s/00-namespace.yaml && git commit -m "ex0 : démarrage" && git push[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl get nodes -o wide[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lNAME             STATUS   ROLES           AGE   VERSION   INTERNAL-IP    EXTERNAL-IP   OS-IMAGE         KERNEL-VERSION                              CONTAINER-RUNTIME
+docker-desktop   Ready    control-plane   21d   v1.36.1   192.168.65.3   <none>        Docker Desktop   6.6.114.1-microsoft-standard-WSL2 (amd64)   docker://29.10.1
+[?2004h[20:59:05 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:08 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[20:59:09 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ kubectl get nodes -o wideall[K
+[?2004lNo resources found in ex-411252293 namespace.
+[?2004h[20:59:11 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ cls
+[?2004lbash: cls: command not found
+[?2004h[21:03:53 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:55 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:55 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:55 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:55 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 
+[?2004l[?2004h[21:03:56 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ [7mkubectl apply -f k8s/01-quota.yaml -f k8s/02-config.yaml[27mkubectl apply -f k8s/01-quota.yaml -f k8s/02-config.yaml
+[?2004lError from server (NotFound): error when creating "k8s/01-quota.yaml": namespaces "ex-411252293" not found
+Error from server (NotFound): error when creating "k8s/01-quota.yaml": namespaces "ex-411252293" not found
+Error from server (NotFound): error when creating "k8s/02-config.yaml": namespaces "ex-411252293" not found
+[?2004h[21:04:03 411252293@SARR-BABACAR devoir-k8s-depot-etudiant]$ 

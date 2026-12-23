@@ -1,0 +1,9 @@
+matricule  : 411252293
+empreinte  : n° 1
+date (UTC) : 2026-12-23 21:08:26
+machine    : SARR-BABACAR — MINGW64_NT-10.0-22631 3.6.9-b4195d69.x86_64
+contexte   : docker-desktop
+namespace  : ex-411252293 (uid eaea9adc-c4a8-4006-9a6a-af8a5a38dfd1)
+nœuds      : docker-desktop=192.168.65.3 uid=f70f676a-1d8f-4d32-a6bf-627fe2ab9eec créé=2026-12-02T16:53:09Z 
+kubelet    : v1.36.1
+EMPREINTE  : db5f88306627
