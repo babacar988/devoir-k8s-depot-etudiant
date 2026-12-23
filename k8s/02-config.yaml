@@ -1,0 +1,4 @@
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: etudiant, namespace: ex-411252293}
+data: {MATRICULE: "411252293", NOM_COMPLET: "Babacar SARR", COULEUR: seagreen}
