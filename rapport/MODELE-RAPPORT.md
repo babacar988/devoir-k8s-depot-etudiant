@@ -1,6 +1,6 @@
-# Modèle de rapport — à exporter en PDF : rapport/rapport-<matricule>.pdf
+# Modèle de rapport — à exporter en PDF : rapport/rapport-<411252293>.pdf
 
-**Page de garde** : nom, matricule, URL du dépôt, cluster utilisé (Rancher Desktop ou Docker Desktop), empreintes n° 1 et n° 2, date.
+**Page de garde** : Babacar SARR, 411252293, URL du dépôt, cluster utilisé (Docker Desktop), empreintes n° 1 et n° 2, date.
 
 **Règles pour chaque capture**
 - Écran complet : terminal et horloge du système visibles, sans recadrage.
